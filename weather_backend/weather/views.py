@@ -2,7 +2,7 @@ import requests
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
 
-API_KEY = "b89454d8165ec0420ca4c679f0c4a5a3"
+API_KEY = "YOUR_OPENWEATHERMAP_API_KEY"
 
 @api_view(['GET'])
 def get_weather(request):
